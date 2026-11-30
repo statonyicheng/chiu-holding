@@ -56,11 +56,14 @@ body{font-family:"Noto Serif TC","Songti TC",serif;color:var(--ink);background:v
 .legend span{display:inline-flex;align-items:center;gap:10px}
 .legend i{display:inline-block;width:38px;height:0;border-top:2px solid var(--navy)}
 .legend i.g{border-color:var(--gold)}
+.legend i.o{border-color:var(--gray);border-top-width:1.5px}
 .legend i.d{border-top-style:dashed;border-color:var(--gray)}
 svg .bx{fill:#fff;stroke:var(--navy);stroke-width:1.6}
 svg .bx-navy{fill:var(--navy);stroke:var(--navy)}
 svg .bx-gold{fill:var(--gold-pale);stroke:var(--gold);stroke-width:1.8}
 svg .bx-goldline{fill:#fff;stroke:var(--gold);stroke-width:2}
+svg .bx-o{fill:#fff;stroke:var(--gray);stroke-width:1.3}
+svg .ln-o{stroke:var(--gray);stroke-width:1.5;fill:none}
 svg .bx-dash{fill:#fff;stroke:var(--gray);stroke-width:1.4;stroke-dasharray:6 5}
 svg .t-name{font-size:19px;font-weight:600;fill:var(--navy);text-anchor:middle}
 svg .t-sub{font-size:12.5px;fill:var(--gray);text-anchor:middle}
@@ -91,7 +94,7 @@ td b{color:var(--navy)}
 .grid.c3{grid-template-columns:repeat(3,1fr)}
 .cell{padding:36px 38px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cell .no{font-size:.84rem;color:var(--gold-dim);letter-spacing:.14em;display:block;margin-bottom:12px}
-.cell h3{font-size:1.12rem;font-weight:600;color:var(--navy);margin-bottom:10px;letter-spacing:.04em}
+.cell h3{text-wrap:balance;font-size:1.12rem;font-weight:600;color:var(--navy);margin-bottom:10px;letter-spacing:.04em}
 .cell p{font-size:.92rem;color:var(--gray);font-weight:300}
 .cell p b{color:var(--ink);font-weight:600}
 
@@ -125,7 +128,7 @@ td b{color:var(--navy)}
 .step .ph b{font-size:1.5rem;font-weight:600;line-height:1.2}
 .step .ph span{font-size:.7rem;letter-spacing:.2em;color:#b8c1d8;margin-top:4px}
 .step .bd{padding:26px 34px}
-.step h3{font-size:1.08rem;color:var(--navy);margin-bottom:6px;letter-spacing:.04em}
+.step h3{text-wrap:balance;font-size:1.08rem;color:var(--navy);margin-bottom:6px;letter-spacing:.04em}
 .step p,.step li{font-size:.92rem;color:var(--gray);font-weight:300}
 .step ul{margin:6px 0 0 1.2em}
 .step b{color:var(--ink);font-weight:600}
@@ -171,7 +174,7 @@ footer p{max-width:720px;font-weight:300}
     </div>
     <span class="eyebrow">Family Holding Structure</span>
     <h1>邱氏家族<br><b>投資控股架構</b>規劃書</h1>
-    <p class="lead">邱董事長及家族成員現以個人名義，分別持有或經營坤維企業、寶昇開發、木木智造、鉅鼎塑料等公司。本規劃以邱董事長為核心，擬設立家族投資公司統一持有各項轉投資，使各公司盈餘集中於單一法人，再依家族需要進行再投資、資金調度或盈餘分配。</p>
+    <p class="lead">邱董事長及家族成員現以個人名義，分別持有或經營坤維企業、寶昇開發、木木智造、鉅鼎塑料等公司。本規劃以邱董事長為核心，擬由家族成員各自設立個人投資公司，共同持有一家控股股份有限公司，再由控股公司統一持有各項轉投資，使各公司盈餘集中於單一法人，再依家族需要進行再投資、資金調度或盈餘分配。</p>
     <div class="hero-client">
       <div><div class="to">PREPARED FOR</div><div class="nm">邱坤正　董事長</div></div>
       <div class="dv"></div>
@@ -187,92 +190,114 @@ footer p{max-width:720px;font-weight:300}
       <span class="no">I</span>
       <h2>現況盤點</h2>
       <div class="rule"></div>
-      <p>四家公司、三位家族成員各自直接持股，彼此之間沒有共同的持股載體。</p>
+      <p>四家公司、三位家族成員各自直接持股，彼此之間沒有共同的持股載體。圖中百分比為持股比例。</p>
     </div>
 
     <div class="diagram">
-      <svg viewBox="0 0 1100 560" role="img" aria-label="現況持股架構圖">
+      <svg viewBox="0 0 1100 590" role="img" aria-label="現況持股架構圖">
         <defs>
           <marker id="a-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000e2f"/></marker>
           <marker id="a-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f4b702"/></marker>
           <marker id="a-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5f6883"/></marker>
         </defs>
-        <text class="t-tier" x="10" y="24">個人股東</text>
-        <text class="t-tier" x="10" y="284">營運公司</text>
-        <line x1="10" y1="258" x2="1090" y2="258" stroke="rgba(18,32,63,.12)" stroke-dasharray="3 5"/>
+        <text class="t-tier" x="10" y="24">股東</text>
+        <text class="t-tier" x="10" y="318">營運公司</text>
 
         <!-- persons -->
-        <rect class="bx-navy" x="160" y="40" width="200" height="80"/>
-        <text class="t-name t-w" x="260" y="76">邱坤正</text>
-        <text class="t-sub t-g" x="260" y="100">邱董・本案主角</text>
+        <rect class="bx-navy" x="60" y="40" width="180" height="80"/>
+        <text class="t-name t-w" x="150" y="76">邱坤正</text>
+        <text class="t-sub t-g" x="150" y="100">邱董・本案主角</text>
 
-        <rect class="bx-gold" x="465" y="40" width="150" height="80"/>
-        <text class="t-name" x="540" y="76">邱子宬</text>
-        <text class="t-sub" x="540" y="100">邱董之子</text>
+        <rect class="bx-gold" x="295" y="40" width="130" height="80"/>
+        <text class="t-name" x="360" y="76">邱子宬</text>
+        <text class="t-sub" x="360" y="100">邱董之子</text>
 
-        <rect class="bx-gold" x="705" y="40" width="150" height="80"/>
-        <text class="t-name" x="780" y="76">彭靖芳</text>
-        <text class="t-sub" x="780" y="100">邱董配偶</text>
+        <rect class="bx-o" x="450" y="40" width="120" height="80"/>
+        <text class="t-name" x="510" y="76">程彩玲</text>
+        <text class="t-sub" x="510" y="100">木木代表人</text>
 
+        <rect class="bx-o" x="610" y="40" width="140" height="80"/>
+        <text class="t-name" x="680" y="76">林俊豪</text>
+        <text class="t-sub" x="680" y="100">林董・合作股東</text>
+
+        <rect class="bx-gold" x="785" y="40" width="130" height="80"/>
+        <text class="t-name" x="850" y="76">彭靖芳</text>
+        <text class="t-sub" x="850" y="100">邱董配偶</text>
+
+        <rect class="bx-o" x="945" y="40" width="130" height="80"/>
+        <text class="t-name" x="1010" y="76">邱泓培</text>
+        <text class="t-sub" x="1010" y="100">鉅鼎代表人・非邱家</text>
+
+        <rect class="bx-o" x="565" y="190" width="150" height="60"/>
+        <text class="t-name" x="640" y="216" style="font-size:16px">林禾呈投資</text>
+        <text class="t-sub" x="640" y="237">林董之投資公司</text>
 
         <!-- links -->
-        <line class="ln" x1="220" y1="120" x2="112" y2="296" marker-end="url(#a-n)"/>
-        <text class="t-lbl" x="76" y="204">代表人</text>
-        <line class="ln" x1="270" y1="120" x2="318" y2="296" marker-end="url(#a-n)"/>
-        <text class="t-lbl" x="238" y="232">代表人</text>
-        <line class="ln" x1="320" y1="120" x2="498" y2="296" marker-end="url(#a-n)"/>
-        <text class="t-lbl" x="392" y="170">持股 19%</text>
-        <line class="ln" x1="540" y1="120" x2="540" y2="296" marker-end="url(#a-n)"/>
-        <text class="t-lbl" x="552" y="214">持股 30%</text>
-        <line class="ln" x1="780" y1="120" x2="838" y2="296" marker-end="url(#a-n)"/>
-        <text class="t-lbl" x="700" y="214">持股 18.75%</text>
+        <line class="ln" x1="110" y1="120" x2="105" y2="326" marker-end="url(#a-n)"/>
+        <text class="t-lbl" x="56" y="230">代表人</text>
+        <line class="ln" x1="160" y1="120" x2="290" y2="326" marker-end="url(#a-n)"/>
+        <text class="t-lbl" x="170" y="268">代表人</text>
+        <line class="ln" x1="215" y1="120" x2="465" y2="326" marker-end="url(#a-n)"/>
+        <text class="t-lbl" x="322" y="186">19%</text>
+        <line class="ln" x1="360" y1="120" x2="510" y2="326" marker-end="url(#a-n)"/>
+        <text class="t-lbl" x="436" y="206">30%</text>
+        <line class="ln-o" x1="510" y1="120" x2="550" y2="326" marker-end="url(#a-d)"/>
+        <text class="t-lbl" x="528" y="160">21%</text>
+        <line class="ln-o" x1="660" y1="120" x2="650" y2="186" marker-end="url(#a-d)"/>
+        <text class="t-lbl" x="668" y="160">代表人</text>
+        <line class="ln-o" x1="640" y1="250" x2="610" y2="326" marker-end="url(#a-d)"/>
+        <text class="t-lbl" x="636" y="296">30%</text>
+        <line class="ln-o" x1="720" y1="120" x2="810" y2="326" marker-end="url(#a-d)"/>
+        <text class="t-lbl" x="782" y="296" text-anchor="end">23.75%</text>
+        <line class="ln" x1="850" y1="120" x2="870" y2="326" marker-end="url(#a-n)"/>
+        <text class="t-lbl" x="870" y="230">18.75%</text>
+        <line class="ln-o" x1="1010" y1="120" x2="940" y2="326" marker-end="url(#a-d)"/>
+        <text class="t-lbl" x="986" y="250">45%</text>
 
         <!-- companies -->
-        <rect class="bx" x="15" y="300" width="190" height="110"/>
-        <text class="t-name" x="110" y="338">坤維企業</text>
-        <text class="t-sub" x="110" y="362">有限公司・桃園中壢</text>
-        <text class="t-sub" x="110" y="386">持股比例待確認</text>
+        <rect class="bx" x="15" y="330" width="180" height="110"/>
+        <text class="t-name" x="105" y="368">坤維企業</text>
+        <text class="t-sub" x="105" y="392">有限公司・桃園中壢</text>
+        <text class="t-sub" x="105" y="416">持股比例待確認</text>
 
-        <rect class="bx" x="225" y="300" width="190" height="110"/>
-        <text class="t-name" x="320" y="338">寶昇開發</text>
-        <text class="t-sub" x="320" y="362">有限公司・臺中西區</text>
-        <text class="t-sub" x="320" y="386">持股比例待確認</text>
+        <rect class="bx" x="210" y="330" width="180" height="110"/>
+        <text class="t-name" x="300" y="368">寶昇開發</text>
+        <text class="t-sub" x="300" y="392">有限公司・臺中西區</text>
+        <text class="t-sub" x="300" y="416">持股比例待確認</text>
 
-        <rect class="bx-goldline" x="445" y="300" width="190" height="110"/>
-        <text class="t-name" x="540" y="338">木木智造</text>
-        <text class="t-sub" x="540" y="362">有限公司・資本 775 萬</text>
-        <text class="t-sub" x="540" y="386">邱家合計 49%</text>
+        <rect class="bx-goldline" x="440" y="330" width="200" height="110"/>
+        <text class="t-name" x="540" y="368">木木智造</text>
+        <text class="t-sub" x="540" y="392">有限公司・資本 775 萬</text>
+        <text class="t-sub" x="540" y="416">邱家 49%・程 21%・林禾呈 30%</text>
 
-        <rect class="bx-goldline" x="775" y="300" width="190" height="110"/>
-        <text class="t-name" x="870" y="338">鉅鼎塑料</text>
-        <text class="t-sub" x="870" y="362">股份有限公司・資本 800 萬</text>
-        <text class="t-sub" x="870" y="386">邱家持股 18.75%・少數股權</text>
+        <rect class="bx-goldline" x="780" y="330" width="200" height="110"/>
+        <text class="t-name" x="880" y="368">鉅鼎塑料</text>
+        <text class="t-sub" x="880" y="392">股份有限公司・資本 800 萬</text>
+        <text class="t-sub" x="880" y="416">邱家 18.75%・少數股權</text>
+        <text class="t-note" x="780" y="466">另有 12.5% 由已故股東之繼承人持有，圖中未列</text>
 
-        <line class="ln-d" x1="110" y1="410" x2="110" y2="460"/>
-        <text class="t-note" x="122" y="440">同址登記・關係待確認</text>
-        <rect class="bx-dash" x="15" y="460" width="190" height="80"/>
-        <text class="t-name" x="110" y="494">科測</text>
-        <text class="t-sub" x="110" y="518">有限公司・代表人非邱家</text>
-
-        <text class="t-note" x="445" y="440">其餘股東：程彩玲 21%、林禾呈投資 30%</text>
-        <text class="t-note" x="775" y="440">其餘股東合計 81.25%</text>
-        <text class="t-note" x="775" y="460">含代表人邱泓培 45%，非邱家成員</text>
+        <line class="ln-d" x1="105" y1="440" x2="105" y2="490"/>
+        <text class="t-note" x="117" y="470">同址登記・關係待確認</text>
+        <rect class="bx-dash" x="15" y="490" width="180" height="80"/>
+        <text class="t-name" x="105" y="524">科測</text>
+        <text class="t-sub" x="105" y="548">有限公司・代表人非邱家</text>
       </svg>
       <div class="legend">
-        <span><i></i>已確認之持股／代表關係</span>
+        <span><i></i>邱家成員之持股／代表關係</span>
+        <span><i class="o"></i>其他股東</span>
         <span><i class="d"></i>待確認</span>
       </div>
     </div>
 
     <div class="tbl-wrap" style="margin-top:30px">
       <table>
-        <thead><tr><th>公司</th><th>統一編號</th><th>組織・所在地</th><th>資本額</th><th>代表人</th><th>邱家持股</th><th>狀態</th></tr></thead>
+        <thead><tr><th>公司</th><th>統一編號</th><th>組織・所在地</th><th>資本額</th><th>代表人</th><th>邱家持股</th><th>其他股東</th><th>狀態</th></tr></thead>
         <tbody>
-          <tr><td><b>坤維企業有限公司</b></td><td>27678877</td><td>有限公司・桃園中壢</td><td class="num">待查</td><td>邱坤正</td><td>待確認</td><td><span class="pill q">缺股東名簿</span></td></tr>
-          <tr><td><b>寶昇開發有限公司</b></td><td>28057411</td><td>有限公司・臺中西區</td><td class="num">待查</td><td>邱坤正</td><td>待確認</td><td><span class="pill q">缺股東名簿</span></td></tr>
-          <tr><td><b>木木智造有限公司</b></td><td>61951435</td><td>有限公司・雲林斗六</td><td class="num">7,750,000</td><td>程彩玲</td><td>邱坤正 19%（1,472,500）<br>邱子宬 30%（2,325,000）</td><td><span class="pill">115.11 增資完成</span></td></tr>
-          <tr><td><b>鉅鼎塑料股份有限公司</b></td><td>83711483</td><td>股份有限公司・彰化員林</td><td class="num">8,000,000</td><td>邱泓培</td><td>彭靖芳 18.75%（1,500,000）</td><td><span class="pill">114 年度已配息</span></td></tr>
-          <tr><td><b>科測有限公司</b></td><td>60303876</td><td>有限公司・與坤維同址</td><td class="num">1,000,000</td><td>黃長琍</td><td>不明</td><td><span class="pill q">關係待確認</span></td></tr>
+          <tr><td><b>坤維企業有限公司</b></td><td>27678877</td><td>有限公司・桃園中壢</td><td class="num">待查</td><td>邱坤正</td><td>待確認</td><td>待確認</td><td><span class="pill q">缺股東名簿</span></td></tr>
+          <tr><td><b>寶昇開發有限公司</b></td><td>28057411</td><td>有限公司・臺中西區</td><td class="num">待查</td><td>邱坤正</td><td>待確認</td><td>待確認</td><td><span class="pill q">缺股東名簿</span></td></tr>
+          <tr><td><b>木木智造有限公司</b></td><td>61951435</td><td>有限公司・雲林斗六</td><td class="num">7,750,000</td><td>程彩玲</td><td>邱坤正 19%（1,472,500）<br>邱子宬 30%（2,325,000）</td><td>程彩玲 21%（1,627,500）<br>林禾呈投資 30%（2,325,000，代表人林俊豪）</td><td><span class="pill">115.11 增資完成</span></td></tr>
+          <tr><td><b>鉅鼎塑料股份有限公司</b></td><td>83711483</td><td>股份有限公司・彰化員林</td><td class="num">8,000,000</td><td>邱泓培</td><td>彭靖芳 18.75%（1,500,000）</td><td>邱泓培 45%（3,600,000）<br>林俊豪 23.75%（1,900,000）<br>繼承人共有 12.5%</td><td><span class="pill">114 年度已配息</span></td></tr>
+          <tr><td><b>科測有限公司</b></td><td>60303876</td><td>有限公司・與坤維同址</td><td class="num">1,000,000</td><td>黃長琍</td><td>不明</td><td>不明</td><td><span class="pill q">關係待確認</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -320,84 +345,108 @@ footer p{max-width:720px;font-weight:300}
       <span class="no">III</span>
       <h2>建議架構</h2>
       <div class="rule"></div>
-      <p>新設一家由邱家成員 100% 持有的投資公司，作為所有轉投資的唯一股東身分。</p>
+      <p>家族成員各自設立個人投資公司，共同持有一家控股股份有限公司；控股公司是所有轉投資的唯一股東身分。</p>
     </div>
 
     <div class="diagram">
-      <svg viewBox="0 0 1100 530" role="img" aria-label="建議控股架構圖">
-        <text class="t-tier" x="10" y="80">家族成員</text>
-        <text class="t-tier" x="10" y="240">控股層</text>
-        <text class="t-tier" x="10" y="366">營運層</text>
+      <svg viewBox="0 0 1100 690" role="img" aria-label="建議控股架構圖">
+        <text class="t-tier" x="10" y="68">家族成員</text>
+        <text class="t-tier" x="10" y="194">個人投資層</text>
+        <text class="t-tier" x="10" y="356">控股層</text>
+        <text class="t-tier" x="10" y="526">營運層</text>
 
-        <rect class="bx-gold" x="330" y="30" width="440" height="90"/>
-        <text class="t-tag" x="550" y="56">家族股東</text>
-        <text class="t-name" x="550" y="84">邱坤正・彭靖芳・邱子宬</text>
-        <text class="t-sub" x="550" y="106">邱董・配偶・子</text>
+        <rect class="bx-gold" x="210" y="30" width="180" height="66"/>
+        <text class="t-name" x="300" y="60">邱坤正</text>
+        <text class="t-sub" x="300" y="82">邱董</text>
+        <rect class="bx-gold" x="460" y="30" width="180" height="66"/>
+        <text class="t-name" x="550" y="60">彭靖芳</text>
+        <text class="t-sub" x="550" y="82">配偶</text>
+        <rect class="bx-gold" x="710" y="30" width="180" height="66"/>
+        <text class="t-name" x="800" y="60">邱子宬</text>
+        <text class="t-sub" x="800" y="82">子</text>
 
-        <line class="ln-g" x1="550" y1="120" x2="550" y2="181" marker-end="url(#a-g)"/>
-        <text class="t-lbl" x="566" y="156">持股 100%</text>
+        <line class="ln-g" x1="300" y1="96" x2="300" y2="148" marker-end="url(#a-g)"/>
+        <line class="ln-g" x1="550" y1="96" x2="550" y2="148" marker-end="url(#a-g)"/>
+        <line class="ln-g" x1="800" y1="96" x2="800" y2="148" marker-end="url(#a-g)"/>
+        <text class="t-lbl" x="314" y="128">100%</text>
+        <text class="t-lbl" x="564" y="128">100%</text>
+        <text class="t-lbl" x="814" y="128">100%</text>
 
-        <rect class="bx-navy" x="380" y="185" width="340" height="100"/>
-        <text class="t-tag t-g" x="550" y="212">H・新設</text>
-        <text class="t-name t-w" x="550" y="242" style="font-size:22px">邱家投資公司（暫名）</text>
-        <text class="t-sub t-w" x="550" y="266">資金樞紐・持股載體</text>
+        <rect class="bx-goldline" x="200" y="152" width="200" height="76"/>
+        <text class="t-name" x="300" y="184">邱董個人投資公司</text>
+        <text class="t-sub" x="300" y="208">暫名・新設</text>
+        <rect class="bx-goldline" x="450" y="152" width="200" height="76"/>
+        <text class="t-name" x="550" y="184">配偶個人投資公司</text>
+        <text class="t-sub" x="550" y="208">暫名・新設</text>
+        <rect class="bx-goldline" x="700" y="152" width="200" height="76"/>
+        <text class="t-name" x="800" y="184">兒子個人投資公司</text>
+        <text class="t-sub" x="800" y="208">暫名・新設</text>
 
-        <path class="ln" d="M550 285V335M130 335H760"/>
-        <path class="ln-d" d="M760 335H970"/>
-        <line class="ln" x1="130" y1="335" x2="130" y2="381" marker-end="url(#a-n)"/>
-        <line class="ln" x1="340" y1="335" x2="340" y2="381" marker-end="url(#a-n)"/>
-        <line class="ln" x1="550" y1="335" x2="550" y2="381" marker-end="url(#a-n)"/>
-        <line class="ln" x1="760" y1="335" x2="760" y2="381" marker-end="url(#a-n)"/>
-        <line class="ln-d" x1="970" y1="335" x2="970" y2="381" marker-end="url(#a-d)"/>
+        <path class="ln" d="M300 228V264H800V228M550 228V264"/>
+        <line class="ln" x1="550" y1="264" x2="550" y2="296" marker-end="url(#a-n)"/>
+        <text class="t-lbl" x="566" y="286">合計持股 100%</text>
 
-        <rect class="bx" x="35" y="385" width="190" height="110"/>
-        <text class="t-name" x="130" y="423">坤維企業</text>
-        <text class="t-sub" x="130" y="447">承接邱董現有出資額</text>
-        <text class="t-sub" x="130" y="471">負責人 邱坤正</text>
+        <rect class="bx-navy" x="370" y="300" width="360" height="104"/>
+        <text class="t-tag t-g" x="550" y="328">新設</text>
+        <text class="t-name t-w" x="550" y="360" style="font-size:22px">邱家控股股份有限公司（暫名）</text>
+        <text class="t-sub t-w" x="550" y="384">資金樞紐・持股載體</text>
 
-        <rect class="bx" x="245" y="385" width="190" height="110"/>
-        <text class="t-name" x="340" y="423">寶昇開發</text>
-        <text class="t-sub" x="340" y="447">承接邱董現有出資額</text>
-        <text class="t-sub" x="340" y="471">負責人 邱坤正</text>
+        <path class="ln" d="M550 404V494M130 494H760"/>
+        <path class="ln-d" d="M760 494H970"/>
+        <line class="ln" x1="130" y1="494" x2="130" y2="540" marker-end="url(#a-n)"/>
+        <line class="ln" x1="340" y1="494" x2="340" y2="540" marker-end="url(#a-n)"/>
+        <line class="ln" x1="550" y1="494" x2="550" y2="540" marker-end="url(#a-n)"/>
+        <line class="ln" x1="760" y1="494" x2="760" y2="540" marker-end="url(#a-n)"/>
+        <line class="ln-d" x1="970" y1="494" x2="970" y2="540" marker-end="url(#a-d)"/>
 
-        <rect class="bx-goldline" x="455" y="385" width="190" height="110"/>
-        <text class="t-name" x="550" y="423">木木智造</text>
-        <text class="t-sub" x="550" y="447">持股 49%</text>
-        <text class="t-sub" x="550" y="471">原邱坤正 19%＋邱子宬 30%</text>
+        <rect class="bx" x="35" y="544" width="190" height="110"/>
+        <text class="t-name" x="130" y="582">坤維企業</text>
+        <text class="t-sub" x="130" y="606">承接邱董現有出資額</text>
+        <text class="t-sub" x="130" y="630">負責人 邱坤正</text>
 
-        <rect class="bx-goldline" x="665" y="385" width="190" height="110"/>
-        <text class="t-name" x="760" y="423">鉅鼎塑料</text>
-        <text class="t-sub" x="760" y="447">持股 18.75%</text>
-        <text class="t-sub" x="760" y="471">原彭靖芳持股・少數股權</text>
+        <rect class="bx" x="245" y="544" width="190" height="110"/>
+        <text class="t-name" x="340" y="582">寶昇開發</text>
+        <text class="t-sub" x="340" y="606">承接邱董現有出資額</text>
+        <text class="t-sub" x="340" y="630">負責人 邱坤正</text>
 
-        <rect class="bx-dash" x="875" y="385" width="190" height="110"/>
-        <text class="t-name" x="970" y="423">科測</text>
-        <text class="t-sub" x="970" y="447">確認為邱家事業後</text>
-        <text class="t-sub" x="970" y="471">再評估納入</text>
+        <rect class="bx-goldline" x="455" y="544" width="190" height="110"/>
+        <text class="t-name" x="550" y="582">木木智造</text>
+        <text class="t-sub" x="550" y="606">持股 49%</text>
+        <text class="t-sub" x="550" y="630">原邱坤正 19%＋邱子宬 30%</text>
+
+        <rect class="bx-goldline" x="665" y="544" width="190" height="110"/>
+        <text class="t-name" x="760" y="582">鉅鼎塑料</text>
+        <text class="t-sub" x="760" y="606">持股 18.75%</text>
+        <text class="t-sub" x="760" y="630">原彭靖芳持股・少數股權</text>
+
+        <rect class="bx-dash" x="875" y="544" width="190" height="110"/>
+        <text class="t-name" x="970" y="582">科測</text>
+        <text class="t-sub" x="970" y="606">確認為邱家事業後</text>
+        <text class="t-sub" x="970" y="630">再評估納入</text>
       </svg>
       <div class="legend">
-        <span><i class="g"></i>家族對投資公司之持股</span>
-        <span><i></i>投資公司對營運公司之持股</span>
+        <span><i class="g"></i>個人對個人投資公司之持股</span>
+        <span><i></i>法人之間的持股</span>
         <span><i class="d"></i>待確認後納入</span>
       </div>
-      <p class="cap">家族成員持有 H；H 再持有各營運公司。各公司盈餘以股利回流 H，依所得稅法第 42 條不計入所得額。</p>
+      <p class="cap">個人持有個人投資公司，個人投資公司持有控股公司，控股公司再持有各營運公司。股利在法人之間逐層回流，依所得稅法第 42 條均不計入所得額。</p>
     </div>
 
     <div class="grid c3" style="margin-top:30px">
       <div class="cell">
         <span class="no">設計一</span>
-        <h3>組織型態：閉鎖性股份有限公司</h3>
-        <p>可發行<b>複數表決權或具否決權的特別股</b>。邱董保留決策權，同時把享有盈餘的普通股逐年移給下一代。若只求簡便，也可先設有限公司，日後再變更組織。</p>
+        <h3>為什麼要兩層</h3>
+        <p>控股公司把盈餘分配給各人的投資公司時，<b>仍屬法人間股利，不計入所得額</b>。每位家族成員可以自行決定何時從自己的投資公司領出，彼此的稅負與資金需求互不牽動。</p>
       </div>
       <div class="cell">
         <span class="no">設計二</span>
-        <h3>股權比例：設立時就配置好</h3>
-        <p>投資公司成立之初淨值最低，是決定邱董、配偶、子女各占多少的最佳時點。等到公司累積了股利與資產，再移轉股權的贈與稅成本會高得多。</p>
+        <h3>持股比例在設立時定案</h3>
+        <p>控股公司成立之初淨值最低，是決定三家個人投資公司各占多少的最佳時點。等到控股公司累積了股利與資產，再調整持股的贈與稅成本會高得多。</p>
       </div>
       <div class="cell">
         <span class="no">設計三</span>
-        <h3>邱董未來的新投資，一律由 H 出面</h3>
-        <p>邱董若另有個人名下的轉投資，可分批移入；之後任何新事業、新增資，都以 H 為股東，不再增加個人直接持股。</p>
+        <h3>新投資一律由控股公司出面</h3>
+        <p>邱董若另有個人名下的轉投資，可分批移入；之後任何新事業、新增資，都以控股公司為股東，不再增加個人直接持股。</p>
       </div>
     </div>
   </div>
@@ -410,7 +459,7 @@ footer p{max-width:720px;font-weight:300}
       <span class="no">IV</span>
       <h2>股利與資金怎麼流動</h2>
       <div class="rule"></div>
-      <p>盈餘先集中到投資公司，再由邱董決定三個去向。</p>
+      <p>盈餘先集中到控股公司，再由邱董決定三個去向。</p>
     </div>
 
     <div class="diagram">
@@ -425,8 +474,8 @@ footer p{max-width:720px;font-weight:300}
         <text class="t-note" x="360" y="262" text-anchor="middle">§42 不計入所得額</text>
 
         <rect class="bx-navy" x="430" y="180" width="260" height="120"/>
-        <text class="t-tag t-g" x="560" y="210">H</text>
-        <text class="t-name t-w" x="560" y="240">邱家投資公司</text>
+        <text class="t-tag t-g" x="560" y="210">控股層</text>
+        <text class="t-name t-w" x="560" y="240">邱家控股公司</text>
         <text class="t-sub t-w" x="560" y="264">營所稅 0・補充保費 0</text>
         <text class="t-note" x="560" y="326" text-anchor="middle">未分配部分，次年度加徵 5%</text>
 
@@ -440,17 +489,18 @@ footer p{max-width:720px;font-weight:300}
 
         <rect class="bx-goldline" x="790" y="195" width="280" height="90"/>
         <text class="t-name" x="930" y="232">③ 集團內短期融通</text>
-        <text class="t-sub" x="930" y="256">公司法 §15：不超過 H 淨值 40%</text>
+        <text class="t-sub" x="930" y="256">公司法 §15：不超過控股公司淨值 40%</text>
         <text class="t-sub" x="930" y="274">須設算利息（所得稅法 §24-3）</text>
 
         <rect class="bx-dash" x="790" y="355" width="280" height="90"/>
-        <text class="t-name" x="930" y="392">④ 分配給家族成員</text>
-        <text class="t-sub" x="930" y="418">此時才課個人股利稅與補充保費</text>
+        <text class="t-name" x="930" y="388">④ 分配至個人投資公司</text>
+        <text class="t-sub" x="930" y="412">仍適用 §42 不計入所得額</text>
+        <text class="t-sub" x="930" y="430">再分配給個人時才課個人稅</text>
       </svg>
       <div class="legend">
         <span><i class="g"></i>股利回流</span>
         <span><i></i>留在法人層運用</span>
-        <span><i class="d"></i>分配至個人（可自主決定時點與金額）</span>
+        <span><i class="d"></i>往上分配（各人自主決定領出時點與金額）</span>
       </div>
     </div>
   </div>
@@ -463,7 +513,7 @@ footer p{max-width:720px;font-weight:300}
       <span class="no">V</span>
       <h2>每配發 100 萬元股利的差別</h2>
       <div class="rule"></div>
-      <p>假設股東適用高所得級距、選擇 28% 分開計稅；投資公司當年度不再往上分配。</p>
+      <p>假設股東適用高所得級距、選擇 28% 分開計稅；控股公司當年度不再往上分配。</p>
     </div>
     <div class="compare">
       <div class="cmp">
@@ -479,7 +529,7 @@ footer p{max-width:720px;font-weight:300}
       </div>
       <div class="cmp hl">
         <span class="k">規劃後</span>
-        <h3>投資公司持股</h3>
+        <h3>控股公司持股</h3>
         <dl>
           <dt>獲配現金股利</dt><dd>1,000,000</dd>
           <dt>營利事業所得稅（§42 不計入）</dt><dd>0</dd>
@@ -487,10 +537,10 @@ footer p{max-width:720px;font-weight:300}
           <dt>未分配盈餘加徵（5%，次年度）</dt><dd>− 50,000</dd>
         </dl>
         <div class="tot"><span>可再運用金額</span><b>950,000</b></div>
-        <small>日後由投資公司分配給個人時，仍須繳納個人股利所得稅。</small>
+        <small>日後由個人投資公司分配給個人時，仍須繳納個人股利所得稅。</small>
       </div>
     </div>
-    <p class="note"><b>這是遞延，不是免稅。</b>投資公司的價值在於把「何時分配、分配給誰、分配多少」的決定權留在邱董手上，並讓留在法人層的資金多出約 25 萬元可以繼續滾動。若家族每年都把股利全數領回個人花用，架構的效益就很有限。</p>
+    <p class="note"><b>這是遞延，不是免稅。</b>兩層架構的價值在於把「何時分配、分配給誰、分配多少」的決定權留在邱董手上，並讓留在法人層的資金多出約 25 萬元可以繼續滾動。若家族每年都把股利全數領回個人花用，架構的效益就很有限。</p>
   </div>
 </section>
 
@@ -513,14 +563,14 @@ footer p{max-width:720px;font-weight:300}
       <div class="step">
         <div class="ph"><b>二</b><span>設立</span></div>
         <div class="bd">
-          <h3>設立邱家投資公司</h3>
-          <p>決定組織型態、資本額與家族成員持股比例；章程訂明特別股條件、股份轉讓限制與盈餘分配方式。資本額以足夠承接第一批持股為準。</p>
+          <h3>設立個人投資公司與控股公司</h3>
+          <p>邱董、配偶、兒子先各自設立個人投資公司，再由三家投資公司共同出資設立控股股份有限公司。決定各家持股比例、董事席次，章程訂明股份轉讓限制與盈餘分配方式；資本額以足夠承接第一批持股為準。</p>
         </div>
       </div>
       <div class="step">
         <div class="ph"><b>三</b><span>移轉</span></div>
         <div class="bd">
-          <h3>把個人持股移入投資公司</h3>
+          <h3>把個人持股移入控股公司</h3>
           <ul>
             <li><b>定價：</b>未上市櫃公司以移轉日的每股（每出資額）淨值為參考。低於淨值移轉，差額可能被認定為贈與。</li>
             <li><b>有限公司出資額</b>（坤維、寶昇、木木）：個人轉讓利得屬財產交易所得，併入綜所稅。木木剛於 115 年 11 月完成現金增資，若邱家係按面額出資，目前成本與淨值接近，是移轉成本最低的時點。</li>
@@ -533,14 +583,14 @@ footer p{max-width:720px;font-weight:300}
         <div class="ph"><b>四</b><span>運作</span></div>
         <div class="bd">
           <h3>建立股利政策與資金調度規則</h3>
-          <p>各營運公司訂定固定的盈餘分配比例；投資公司訂定再投資與融通的核決權限，資金貸與留存董事會（或股東同意）紀錄並設算利息。</p>
+          <p>各營運公司訂定固定的盈餘分配比例；控股公司訂定再投資與融通的核決權限，資金貸與留存董事會（或股東同意）紀錄並設算利息。</p>
         </div>
       </div>
       <div class="step">
         <div class="ph"><b>五</b><span>傳承</span></div>
         <div class="bd">
-          <h3>分年移轉投資公司股權</h3>
-          <p>邱董與配偶各自運用每年贈與免稅額（現行每位贈與人 244 萬元，以申報年度公告為準），將普通股逐年移給下一代；控制權以特別股保留。日後只需處理一家公司的股權。</p>
+          <h3>分年移轉個人投資公司股權</h3>
+          <p>邱董與配偶各自運用每年贈與免稅額（現行每位贈與人 244 萬元，以申報年度公告為準），將自己那一家投資公司的股權逐年移給下一代；邱董以控股公司董事席次保留決策權。傳承時不必再動到任何一家營運公司的股權。</p>
         </div>
       </div>
     </div>
@@ -558,9 +608,9 @@ footer p{max-width:720px;font-weight:300}
     <ul class="check">
       <li><div><b>坤維企業、寶昇開發的股東結構。</b><span>目前僅知邱董為代表人，資本額、持股比例、其他股東尚未取得。</span></div></li>
       <li><div><b>科測有限公司與邱家的關係。</b><span>115 年 2 月設立、登記於坤維同址、代表人為黃長琍。若實質為邱家事業，應評估納入；若只是出租地址，則排除。</span></div></li>
-      <li><div><b>鉅鼎塑料的定位。</b><span>邱家僅持有 18.75%，代表人邱泓培（持股 45%）並非邱家成員，屬少數股權的財務性投資。移入投資公司後可享股利不計入所得的效果，但對經營與股利政策沒有主導權。</span></div></li>
+      <li><div><b>鉅鼎塑料的定位。</b><span>邱家僅持有 18.75%，代表人邱泓培（持股 45%）並非邱家成員，屬少數股權的財務性投資。移入控股公司後可享股利不計入所得的效果，但對經營與股利政策沒有主導權。</span></div></li>
       <li><div><b>邱董其他個人轉投資。</b><span>含未擔任負責人的出資、境外公司、上市櫃股票與不動產，請一併提供。</span></div></li>
-      <li><div><b>各公司淨值與累積盈餘。</b><span>決定移轉價格、移轉稅負與投資公司所需資本額。</span></div></li>
+      <li><div><b>各公司淨值與累積盈餘。</b><span>決定移轉價格、移轉稅負與控股公司所需資本額。</span></div></li>
       <li><div><b>各公司名下是否有不動產。</b><span>影響淨值計算與是否適用房地合一稅之特定股權交易規定。</span></div></li>
     </ul>
     <div class="grid c3" style="margin-top:30px">
@@ -571,13 +621,13 @@ footer p{max-width:720px;font-weight:300}
       </div>
       <div class="cell">
         <span class="no">風險二</span>
-        <h3>投資公司的維持成本</h3>
-        <p>每年須記帳、申報營所稅與未分配盈餘。出售持股的所得雖停徵營所稅，仍須計入營利事業基本所得額（稅率 12%）。</p>
+        <h3>多層架構的維持成本</h3>
+        <p>三家個人投資公司加一家控股公司，每家每年都須記帳、申報營所稅與未分配盈餘。出售持股的所得雖停徵營所稅，仍須計入營利事業基本所得額（稅率 12%）。</p>
       </div>
       <div class="cell">
         <span class="no">風險三</span>
         <h3>資金貸與的限制</h3>
-        <p>投資公司借款給集團公司，限於有業務往來或短期融通必要，且融通金額不得超過貸與企業淨值 40%；股東個人長期掛帳的往來也應一併清理。</p>
+        <p>控股公司借款給集團公司，限於有業務往來或短期融通必要，且融通金額不得超過貸與企業淨值 40%；股東個人長期掛帳的往來也應一併清理。</p>
       </div>
     </div>
   </div>
