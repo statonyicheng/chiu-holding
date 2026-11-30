@@ -145,6 +145,26 @@ td b{color:var(--navy)}
 .step ul{margin:6px 0 0 1.2em}
 .step b{color:var(--ink);font-weight:600}
 
+.gantt-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line)}
+.gantt{min-width:940px}
+.g-row{display:grid;grid-template-columns:330px 1fr;border-bottom:1px solid var(--line)}
+.g-row:last-child{border-bottom:none}
+.g-row.first{border-top:1px solid rgba(18,32,63,.28)}
+.g-lab{padding:14px 20px;display:grid;grid-template-columns:74px 1fr;gap:10px;align-items:center;border-right:1px solid var(--line)}
+.g-lab>b{font-size:.8rem;color:var(--gold-dim);letter-spacing:.06em;font-weight:600;white-space:nowrap}
+.g-lab>div{grid-column:2}
+.g-lab h3{font-size:.96rem;color:var(--navy);font-weight:600;line-height:1.5}
+.g-lab p{font-size:.78rem;color:var(--gray);font-weight:300;line-height:1.6}
+.g-track{display:grid;grid-template-columns:repeat(12,1fr) 2.2fr;align-items:center}
+.g-track i{grid-row:1;align-self:stretch;border-right:1px solid var(--line)}
+.g-track i:last-of-type{border-right:none;background:rgba(244,183,2,.07)}
+.g-track .bar{grid-row:1;height:30px;margin:0 3px;background:var(--navy);color:#fff;font-size:.76rem;letter-spacing:.08em;display:flex;align-items:center;justify-content:center;white-space:nowrap;z-index:1}
+.g-track .bar.g{background:var(--gold);color:var(--navy);font-weight:600}
+.g-head{background:var(--navy);color:#fff}
+.g-head .g-lab{display:block;font-size:.84rem;letter-spacing:.12em;border-right-color:rgba(255,255,255,.15)}
+.g-head .g-track span{grid-row:1;text-align:center;font-size:.8rem;letter-spacing:.06em;padding:14px 0;border-right:1px solid rgba(255,255,255,.15)}
+.g-head .g-track span:last-child{border-right:none;color:var(--gold)}
+.gantt-note{margin-top:12px;font-size:.82rem;color:var(--gray);font-weight:300;text-align:center}
 /* checklist */
 .check{list-style:none;background:var(--card);border:1px solid var(--line)}
 .check li{display:grid;grid-template-columns:44px 1fr;padding:18px 26px;border-bottom:1px solid var(--line);font-size:.94rem}
@@ -573,46 +593,64 @@ footer p{max-width:720px;font-weight:300}
       <h2>執行步驟</h2>
       <div class="rule"></div>
     </div>
-    <div class="steps">
-      <div class="step">
-        <div class="ph"><b>一</b><span>盤點</span></div>
-        <div class="bd">
-          <h3>補齊各公司股東名簿與財報</h3>
-          <p>取得坤維、寶昇的最新變更登記表與近三年資產負債表，確認邱董實際持股、各公司淨值與累積未分配盈餘；一併釐清科測與邱家的關係，以及邱董其他個人轉投資。</p>
-        </div>
+    <div class="gantt-wrap">
+      <div class="gantt">
+      <div class="g-row g-head">
+        <div class="g-lab">工作項目</div>
+        <div class="g-track"><span style="grid-column:1/3">第 1 個月</span><span style="grid-column:3/5">第 2 個月</span><span style="grid-column:5/7">第 3 個月</span><span style="grid-column:7/9">第 4 個月</span><span style="grid-column:9/11">第 5 個月</span><span style="grid-column:11/13">第 6 個月</span><span style="grid-column:13/14">次年度起</span></div>
       </div>
-      <div class="step">
-        <div class="ph"><b>二</b><span>設立</span></div>
-        <div class="bd">
-          <h3>設立個人投資公司與控股公司</h3>
-          <p>邱董、配偶、兒子先各自設立個人投資公司，再由三家投資公司共同出資設立控股股份有限公司。決定各家持股比例、董事席次，章程訂明股份轉讓限制與盈餘分配方式；資本額以足夠承接第一批持股為準。</p>
-        </div>
+      <div class="g-row first">
+        <div class="g-lab"><b>一・盤點</b><div><h3>補齊股東名簿與財報</h3><p>坤維、寶昇變更登記表與近三年報表；釐清科測關係</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar " style="grid-column:1/3">4 週</span></div>
       </div>
-      <div class="step">
-        <div class="ph"><b>三</b><span>移轉</span></div>
-        <div class="bd">
-          <h3>把個人持股移入控股公司</h3>
-          <ul>
-            <li><b>定價：</b>未上市櫃公司以移轉日的每股（每出資額）淨值為參考。低於淨值移轉，差額可能被認定為贈與。</li>
-            <li><b>有限公司出資額</b>（坤維、寶昇、木木）：個人轉讓利得屬財產交易所得，併入綜所稅。木木剛於 115 年 11 月完成現金增資，若邱家係按面額出資，目前成本與淨值接近，是移轉成本最低的時點。</li>
-            <li><b>股份有限公司股份</b>（鉅鼎）：依是否簽證發行股票，分別適用證券交易（證交稅 0.3%，個人未上市櫃股票交易所得計入基本所得額）或財產交易所得。</li>
-            <li><b>同意程序：</b>木木為有限公司，股東轉讓出資須經其他股東表決權過半數同意（公司法第 111 條），需事先與程彩玲、林禾呈投資溝通。</li>
-          </ul>
-        </div>
+      <div class="g-row first">
+        <div class="g-lab"><b>二・設立</b><div><h3>設立三家個人投資公司</h3><p>邱董、配偶、兒子各一家</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar " style="grid-column:3/5">4 週</span></div>
       </div>
-      <div class="step">
-        <div class="ph"><b>四</b><span>運作</span></div>
-        <div class="bd">
-          <h3>建立股利政策與資金調度規則</h3>
-          <p>各營運公司訂定固定的盈餘分配比例；控股公司訂定再投資與融通的核決權限，資金貸與留存董事會（或股東同意）紀錄並設算利息。</p>
-        </div>
+      <div class="g-row">
+        <div class="g-lab"><div><h3>設立控股股份有限公司</h3><p>三家投資公司共同出資；定持股比例與董事席次</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar " style="grid-column:4/7">6 週</span></div>
       </div>
-      <div class="step">
-        <div class="ph"><b>五</b><span>傳承</span></div>
-        <div class="bd">
-          <h3>分年移轉個人投資公司股權</h3>
-          <p>邱董與配偶各自運用每年贈與免稅額（現行每位贈與人 244 萬元，以申報年度公告為準），將自己那一家投資公司的股權逐年移給下一代；邱董以控股公司董事席次保留決策權。傳承時不必再動到任何一家營運公司的股權。</p>
-        </div>
+      <div class="g-row first">
+        <div class="g-lab"><b>三・移轉</b><div><h3>淨值評估、定價與股東同意</h3><p>木木須經其他股東表決權過半數同意</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar " style="grid-column:5/8">6 週</span></div>
+      </div>
+      <div class="g-row">
+        <div class="g-lab"><div><h3>持股移轉與變更登記</h3><p>坤維、寶昇、木木、鉅鼎分批辦理</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar " style="grid-column:7/11">8 週</span></div>
+      </div>
+      <div class="g-row first">
+        <div class="g-lab"><b>四・運作</b><div><h3>股利政策與資金調度規則</h3><p>盈餘分配比例、融通核決權限、利息設算</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar " style="grid-column:9/13">8 週</span></div>
+      </div>
+      <div class="g-row first">
+        <div class="g-lab"><b>五・傳承</b><div><h3>分年移轉個人投資公司股權</h3><p>運用每年贈與免稅額，逐年辦理</p></div></div>
+        <div class="g-track"><i style="grid-column:1/3"></i><i style="grid-column:3/5"></i><i style="grid-column:5/7"></i><i style="grid-column:7/9"></i><i style="grid-column:9/11"></i><i style="grid-column:11/13"></i><i style="grid-column:13/14"></i><span class="bar g" style="grid-column:13/14">逐年進行</span></div>
+      </div>
+      </div>
+    </div>
+    <p class="gantt-note">時程為預估，自取得完整資料起算；實際進度依主管機關核准與其他股東配合情形調整。</p>
+
+    <div class="grid c2" style="margin-top:30px">
+      <div class="cell">
+        <span class="no">移轉重點一</span>
+        <h3>定價以淨值為準</h3>
+        <p>未上市櫃公司以移轉日的每股（每出資額）淨值為參考。低於淨值移轉，差額可能被認定為贈與。</p>
+      </div>
+      <div class="cell">
+        <span class="no">移轉重點二</span>
+        <h3>有限公司出資額：坤維、寶昇、木木</h3>
+        <p>個人轉讓利得屬財產交易所得，併入綜所稅。木木剛於 115 年 11 月完成現金增資，若邱家係按面額出資，目前成本與淨值接近，是<b>移轉成本最低的時點</b>。</p>
+      </div>
+      <div class="cell">
+        <span class="no">移轉重點三</span>
+        <h3>股份有限公司股份：鉅鼎</h3>
+        <p>依是否簽證發行股票，分別適用證券交易（證交稅 0.3%，個人未上市櫃股票交易所得計入基本所得額）或財產交易所得。</p>
+      </div>
+      <div class="cell">
+        <span class="no">移轉重點四</span>
+        <h3>傳承以個人投資公司為單位</h3>
+        <p>邱董與配偶各自運用每年贈與免稅額（現行每位贈與人 244 萬元，以申報年度公告為準），逐年移轉自己那一家投資公司的股權；邱董以控股公司董事席次保留決策權。</p>
       </div>
     </div>
   </div>
