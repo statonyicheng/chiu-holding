@@ -120,6 +120,15 @@ td b{color:var(--navy)}
 .doc{margin:30px auto 0;max-width:820px;background:var(--card);border:1px solid var(--line);padding:22px}
 .doc img{display:block;width:100%;height:auto}
 .doc figcaption{margin-top:14px;font-size:.84rem;color:var(--gray);font-weight:300;text-align:center}
+.diff{margin-top:28px;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:36px;padding:28px 38px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold)}
+.diff .k{font-size:.72rem;letter-spacing:.34em;color:var(--gold-dim)}
+.diff p{font-size:.95rem;color:var(--gray);font-weight:300;margin-top:4px}
+.diff>b{font-size:2.5rem;font-weight:700;color:var(--navy);letter-spacing:.02em;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.2}
+.diff>b small{font-size:1rem;font-weight:500;margin-left:6px}
+.diff dl{font-size:.84rem;color:var(--gray);text-align:right;border-left:1px solid var(--line);padding-left:30px;white-space:nowrap}
+.diff dt{font-variant-numeric:tabular-nums}
+.diff dd{color:var(--navy);font-weight:600}
+@media(max-width:820px){.diff{grid-template-columns:1fr;gap:12px;padding:24px}.diff dl{text-align:left;border-left:none;padding-left:0}.diff>b{font-size:2.1rem}}
 .note{margin-top:26px;padding:20px 26px;border-left:3px solid var(--gold);background:var(--card);font-size:.9rem;color:var(--gray)}
 .note b{color:var(--navy)}
 
@@ -547,7 +556,12 @@ footer p{max-width:720px;font-weight:300}
         <small>日後由個人投資公司分配給個人時，仍須繳納個人股利所得稅。</small>
       </div>
     </div>
-    <p class="note"><b>這是遞延，不是免稅。</b>兩層架構的價值在於把「何時分配、分配給誰、分配多少」的決定權留在邱董手上，並讓留在法人層的資金多出約 25 萬元可以繼續滾動。若家族每年都把股利全數領回個人花用，架構的效益就很有限。</p>
+    <div class="diff">
+      <div><span class="k">差異金額</span><p>每配發 100 萬元股利，留在法人層可再運用的資金多出</p></div>
+      <b>＋251,100<small>元</small></b>
+      <dl><dt>950,000 − 698,900</dt><dd>相當於股利的 25.11%</dd></dl>
+    </div>
+    <p class="note"><b>這是遞延，不是免稅。</b>兩層架構的價值在於把「何時分配、分配給誰、分配多少」的決定權留在邱董手上，並讓留在法人層的資金多出 251,100 元可以繼續滾動。若家族每年都把股利全數領回個人花用，架構的效益就很有限。</p>
   </div>
 </section>
 
